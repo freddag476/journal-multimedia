@@ -1,8 +1,5 @@
 # Journal
 
-# Cours 5-8
-
-
 ## Cours 5
 Test d'animation simple pour me familiariser avec la fonction d'animation de Krita
 ![Gnome](image/gnome.gif)
@@ -27,3 +24,9 @@ Brainstorming avec partenaire pour contenu de l'animation du projet final afin d
 
 ## Cours 11 
 Conception du paysage sonore remis pour l'EVS 3
+
+## Cours 13
+Création du scénario et conception du storyboard en équipe
+
+## Cours 14
+Tout le cours a été dédié a dessiner les frames de l'animation. le reste a été fait hors des heures de cours. 
