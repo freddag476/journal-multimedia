@@ -1,7 +1,7 @@
 # EVS 4
 
 ## Le duel
-Projet: Le duel 
+Projet: Le duel\
 Durée:1min58\
 Format: MP4 1920x1080\
 Équipe: Duo (Ariane Mathurin)
